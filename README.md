@@ -78,7 +78,7 @@ The script processes all .tif images found directly inside the input folder.
 - Before running the pipeline, open config.py and check that the acquisition and segmentation settings match your images.
 
     Example channel configuration:
-
+```text
     CHANNEL_AXIS = 1
     CHANNEL_NAMES = ["DAPI", "FBL"] 
     DAPI_LAYER_NAME = "DAPI" 
@@ -88,7 +88,7 @@ The script processes all .tif images found directly inside the input folder.
     Z_SPACING = 0.25
     Y_SPACING = 0.29
     X_SPACING = 0.29
-
+```
 
     Important:
 
