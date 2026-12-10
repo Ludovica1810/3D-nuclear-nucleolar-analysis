@@ -12,36 +12,38 @@ The workflow includes:
 
 The pipeline processes images one at a time and saves intermediate results after each completed image, allowing the analysis to be resumed without repeating previously processed images.
 
-### Installation
 
-Create a dedicated Conda environment with Napari and the packages required for the analysis:
+## Installation
 
-```bash
-conda create -n napari_env -c conda-forge python=3.10 napari=0.5.6 pyqt "numpy<2"
-conda activate napari_env
-````
-
-Install the required Napari plugins:
+Clone the repository:
 
 ```bash
-python -m pip install \
-  napari-tools-menu \
-  napari-segment-blobs-and-things-with-membranes \
-  napari-skimage-regionprops \
-  napari-allencell-segmenter
+git clone https://github.com/Ludovica1810/3D-nuclear-nucleolar-analysis.git
+cd 3D-nuclear-nucleolar-analysis
 ```
 
-Check that the installed packages are compatible:
+Create the Conda environment using the provided `environment.yml` file:
+
+```bash
+conda env create -f environment.yml
+```
+
+Activate the environment:
+
+```bash
+conda activate nuclear_3d_if
+```
+
+All required Python dependencies and Napari plugins are installed through the environment file.
+
+To check the installation:
 
 ```bash
 python -m pip check
 ```
 
-Launch Napari:
+The pipeline can then be launched as described in the **How to run** section.
 
-```bash
-napari
-```
 
 ### How to run
 
