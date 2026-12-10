@@ -78,18 +78,20 @@ The script processes all .tif images found directly inside the input folder.
 - Before running the pipeline, open config.py and check that the acquisition and segmentation settings match your images.
 
     Example channel configuration:
-```text
-    CHANNEL_AXIS = 1
-    CHANNEL_NAMES = ["DAPI", "FBL"] 
-    DAPI_LAYER_NAME = "DAPI" 
-    FBL_LAYER_NAME = "FBL"
 
-    Aquisition parameters
-    Z_SPACING = 0.25
-    Y_SPACING = 0.29
-    X_SPACING = 0.29 ```
+```python
+CHANNEL_AXIS = 1
+CHANNEL_NAMES = ["DAPI", "AHDC1", "FBL"]
+DAPI_LAYER_NAME = "DAPI"
+FBL_LAYER_NAME = "FBL"
 
-    Important:
+# Acquisition parameters (µm)
+Z_SPACING = 0.25
+Y_SPACING = 0.29
+X_SPACING = 0.29
+``` 
+
+*** Important:
 
     * `DAPI_LAYER_NAME` and `FBL_LAYER_NAME` must exactly match the  names in `CHANNEL_NAMES`.
     * `NUCLEI_LABELS_NAME` and `FBL_LABELS_NAME` are the names assigned to the segmentation layers in Napari and normally do not need to be changed.
