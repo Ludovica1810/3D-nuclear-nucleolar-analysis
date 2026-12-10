@@ -87,8 +87,7 @@ The script processes all .tif images found directly inside the input folder.
     Aquisition parameters
     Z_SPACING = 0.25
     Y_SPACING = 0.29
-    X_SPACING = 0.29
-    ```
+    X_SPACING = 0.29 ```
 
     Important:
 
