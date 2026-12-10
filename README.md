@@ -142,6 +142,7 @@ When the image has been processed successfully, close the Napari window to conti
 
 Results are organized into two folders:
 
+```text
 output_folder/
 ├── channels_labels/
 │   ├── *_DAPI.tif
@@ -152,6 +153,7 @@ output_folder/
 └── tables/
     ├── *_nucleus_measurements.csv
     └── final_DATE_nucleus_measurements.csv
+```
 
 The channels_labels folder contains the saved image channels and corrected segmentation labels.
 
