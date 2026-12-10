@@ -1,6 +1,4 @@
-=====================================================
-Overview
-=====================================================
+### Overview
 This pipeline performs semi-automatic 3D segmentation and quantification of nuclei and fibrillarin (FBL)-positive objects.
 
 The workflow includes:
@@ -14,9 +12,8 @@ The workflow includes:
 
 The pipeline processes images one at a time and saves intermediate results after each completed image, allowing the analysis to be resumed without repeating previously processed images.
 
-=====================================================
-Installation
-=====================================================
+### Installation
+
 Create a dedicated Conda environment with Napari and the packages required for the analysis:
 
 ```bash
@@ -46,9 +43,9 @@ Launch Napari:
 napari
 ```
 
-=====================================================
-How to run
-=====================================================
+
+### How to run
+
 
 Activate the conda environment 
 
@@ -65,9 +62,8 @@ python main.py /path/to/input_images /path/to/results
 
 The script processes all .tif images found directly inside the input folder.
 
-=====================================================
-Requirements
-=====================================================
+
+### Requirements
 
 - The pipeline expects 3D multichannel TIFF images (.tif).
 
@@ -106,9 +102,9 @@ Requirements
     The effect of these changes can be checked during the interactive part of the pipeline,
     and the parameters can be tested on a few representative images before running the complete analysis.
 
-=====================================================
-Interactive workflow in Napari
-=====================================================
+
+### Interactive workflow in Napari
+
 
 The pipeline includes manual quality-control steps in Napari.
 
@@ -141,9 +137,8 @@ The pipeline includes manual quality-control steps in Napari.
 When the image has been processed successfully, close the Napari window to continue to the next image.
 
 
-=====================================================
-Output
-=====================================================
+
+### Output
 
 Results are organized into two folders:
 
