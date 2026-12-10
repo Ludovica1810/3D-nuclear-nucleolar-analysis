@@ -43,24 +43,33 @@ Launch Napari:
 napari
 ```
 
-
 ### How to run
 
+Activate the Conda environment:
 
-Activate the conda environment 
-
+```bash
 conda activate napari_env
+```
 
-python main.py <input_folder> <output_folder> 
+Run the pipeline:
+
+```bash
+python main.py <input_folder> <output_folder>
+```
 
 For example:
 
+```bash
 python main.py /path/to/input_images /path/to/results
+```
 
-<input_folder>: folder containing the original .tif images
-<output_folder>: folder where the analysis results will be saved
+Where:
 
-The script processes all .tif images found directly inside the input folder.
+- `<input_folder>`: directory containing the original `.tif` images.
+- `<output_folder>`: directory where the analysis results will be saved.
+
+The script processes all `.tif` images located directly inside the input folder.
+
 
 
 ### Requirements
