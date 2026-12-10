@@ -91,17 +91,15 @@ Y_SPACING = 0.29
 X_SPACING = 0.29
 ``` 
 
-** Important: **
 
-    * `DAPI_LAYER_NAME` and `FBL_LAYER_NAME` must exactly match the  names in `CHANNEL_NAMES`.
-    * `NUCLEI_LABELS_NAME` and `FBL_LABELS_NAME` are the names assigned to the segmentation layers in Napari and normally do not need to be changed.
+**Important:**
 
-    config.py allows the user to manually modify the segmentation parameters to make them better suited to different images.
+- `DAPI_LAYER_NAME` and `FBL_LAYER_NAME` must exactly match their corresponding names in `CHANNEL_NAMES`.
+- `NUCLEI_LABELS_NAME` and `FBL_LABELS_NAME` define the names of the segmentation layers in Napari and normally do not need to be changed.
 
-    Detailed explanations of the effect of each segmentation parameter are provided directly in config.py.
+Segmentation parameters can be adjusted in `config.py` to accommodate different images. Each parameter is documented in the configuration file, including its purpose and the expected effects of changing its value.
 
-    The effect of these changes can be checked during the interactive part of the pipeline,
-    and the parameters can be tested on a few representative images before running the complete analysis.
+Parameter settings can be evaluated during the interactive segmentation workflow in Napari. We recommend testing them on a few representative images before processing the complete dataset.
 
 
 ### Interactive workflow in Napari
