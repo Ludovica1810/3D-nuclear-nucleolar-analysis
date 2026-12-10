@@ -91,7 +91,7 @@ Y_SPACING = 0.29
 X_SPACING = 0.29
 ``` 
 
-*** Important:
+** Important: **
 
     * `DAPI_LAYER_NAME` and `FBL_LAYER_NAME` must exactly match the  names in `CHANNEL_NAMES`.
     * `NUCLEI_LABELS_NAME` and `FBL_LABELS_NAME` are the names assigned to the segmentation layers in Napari and normally do not need to be changed.
