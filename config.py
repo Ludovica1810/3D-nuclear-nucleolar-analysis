@@ -16,7 +16,7 @@
 CHANNEL_AXIS = 1
 
 # Channel names in the same order as stored in the TIFF.
-CHANNEL_NAMES = ["DAPI", "AHDC1", "FBL"]
+CHANNEL_NAMES = ["DAPI", "FBL"]
 
 # Physical voxel size in micrometres.
 # Update these values if pixel size or Z-step changes.
