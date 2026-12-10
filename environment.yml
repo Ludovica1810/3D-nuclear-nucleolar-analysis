@@ -1,0 +1,25 @@
+
+name: nuclear_3d_if
+
+channels:
+  - conda-forge
+
+dependencies:
+  - python=3.10
+  - pip
+  - napari=0.5.6
+  - pyqt=5
+  - numpy=1.26.4
+  - pandas=2.3.3
+  - scipy=1.15.2
+  - scikit-image=0.25.2
+  - tifffile=2025.5.10
+  - magicgui=0.10.2
+
+  - pip:
+      - aicssegmentation==0.5.3
+      - napari-tools-menu==0.1.20
+      - napari-segment-blobs-and-things-with-membranes==0.3.12
+      - napari-skimage-regionprops==0.10.1
+      - napari-allencell-segmenter==2.1.13
+
